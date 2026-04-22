@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web para Colegios | Equipo INCES</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #1a1a1a;
+            background: #fff;
+        }
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 0 24px;
+        }
+        .hero {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            padding: 60px 0;
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: 2.2rem;
+            margin-bottom: 16px;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto 24px;
+            opacity: 0.95;
+        }
+        .hero-badge {
+            background: #e67e22;
+            display: inline-block;
+            padding: 8px 20px;
+            border-radius: 40px;
+            font-size: 0.9rem;
+            font-weight: bold;
+        }
+        section {
+            padding: 48px 0;
+            border-bottom: 1px solid #eee;
+        }
+        section h2 {
+            font-size: 1.8rem;
+            margin-bottom: 24px;
+            color: #1e3c72;
+            text-align: center;
+        }
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 24px;
+            margin-top: 24px;
+        }
+        .benefit-card {
+            text-align: center;
+            padding: 24px;
+            background: #f8f9fa;
+            border-radius: 12px;
+        }
+        .benefit-card h3 {
+            margin: 12px 0 8px;
+        }
+        .benefit-card p {
+            font-size: 0.95rem;
+            color: #555;
+        }
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 24px;
+            margin-top: 24px;
+        }
+        .team-card {
+            text-align: center;
+            padding: 24px;
+            background: #f8f9fa;
+            border-radius: 12px;
+            border-top: 4px solid #e67e22;
+        }
+        .team-card h3 {
+            color: #1e3c72;
+            margin-bottom: 8px;
+        }
+        .team-role {
+            color: #e67e22;
+            font-weight: bold;
+            margin-bottom: 12px;
+        }
+        .social-proof {
+            background: #f0f7ff;
+            border-radius: 16px;
+            padding: 32px;
+            text-align: center;
+        }
+        .price-box {
+            background: #1e3c72;
+            color: white;
+            padding: 32px;
+            border-radius: 16px;
+            text-align: center;
+            max-width: 400px;
+            margin: 0 auto;
+        }
+        .price-number {
+            font-size: 3rem;
+            font-weight: bold;
+            margin: 16px 0;
+        }
+        .price-number small {
+            font-size: 1rem;
+        }
+        .price-note {
+            font-size: 0.85rem;
+            opacity: 0.8;
+            margin-top: 16px;
+        }
+        .cta-button {
+            display: inline-block;
+            background: #e67e22;
+            color: white;
+            padding: 14px 32px;
+            text-decoration: none;
+            border-radius: 40px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            margin: 16px 8px;
+            transition: background 0.3s;
+        }
+        .cta-button:hover {
+            background: #d35400;
+        }
+        .cta-button-outline {
+            background: transparent;
+            border: 2px solid #e67e22;
+            color: #e67e22;
+        }
+        .cta-button-outline:hover {
+            background: #e67e22;
+            color: white;
+        }
+        footer {
+            background: #1a1a1a;
+            color: #888;
+            text-align: center;
+            padding: 32px 0;
+            font-size: 0.85rem;
+        }
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 1.6rem; }
+            section h2 { font-size: 1.4rem; }
+            .price-number { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <div class="container">
+            <div class="hero-badge">🎓 Equipo INCES - Desarrollo de Software</div>
+            <h1>¿Tu colegio pierde alumnos porque NO se ve profesional en Google?</h1>
+            <p>Te ayudamos a tener una página web moderna, que se vea bien en celular y que los padres confíen desde el primer clic.</p>
+            <a href="#contacto" class="cta-button">📞 Quiero más información</a>
+            <a href="#demo" class="cta-button cta-button-outline">👀 Ver página de ejemplo</a>
+        </div>
+    </div>
+
+    <div class="container">
+        <section>
+            <h2>✅ Lo que logras con una página web profesional</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <span style="font-size: 2rem;">📱</span>
+                    <h3>Los padres te encuentran</h3>
+                    <p>Cuando buscan "colegios cerca de mí" en Google, tu colegio aparece bien presentado.</p>
+                </div>
+                <div class="benefit-card">
+                    <span style="font-size: 2rem;">⏰</span>
+                    <h3>Respondes sin atender el teléfono</h3>
+                    <p>Formulario de contacto y WhatsApp integrado. Los padres escriben cuando quieren.</p>
+                </div>
+                <div class="benefit-card">
+                    <span style="font-size: 2rem;">🏆</span>
+                    <h3>Confianza al instante</h3>
+                    <p>Una web bien hecha comunica "este colegio es serio y organizado".</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>📦 ¿Qué incluye el paquete básico?</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <h3>🌐 Página profesional</h3>
+                    <p>Inicio, Nosotros, Servicios, Galería, Contacto</p>
+                </div>
+                <div class="benefit-card">
+                    <h3>📱 Diseño adaptado a celular</h3>
+                    <p>Se ve perfecto en WhatsApp, Instagram y navegador</p>
+                </div>
+                <div class="benefit-card">
+                    <h3>💬 WhatsApp flotante</h3>
+                    <p>Botón directo a secretaría o administración</p>
+                </div>
+                <div class="benefit-card">
+                    <h3>🔒 SSL y hosting incluido</h3>
+                    <p>Seguridad y página siempre activa</p>
+                </div>
+                <div class="benefit-card">
+                    <h3>📧 Correo del colegio</h3>
+                    <p>info@tucolegio.com - se ve profesional</p>
+                </div>
+                <div class="benefit-card">
+                    <h3>🔄 Mantenimiento mensual</h3>
+                    <p>Nos encargamos de que todo funcione siempre</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN SOBRE NOSOTROS CON NOMBRES REALES -->
+        <section>
+            <h2>👥 Quiénes somos</h2>
+            <p style="text-align: center; margin-bottom: 32px;">Tres estudiantes del INCES, unidos para ofrecer páginas web profesionales a colegios semi privados.</p>
+            <div class="team-grid">
+                <div class="team-card">
+                    <span style="font-size: 2.5rem;">⚙️</span>
+                    <h3>Jesús Pérez</h3>
+                    <div class="team-role">Administrador de Servidores</div>
+                    <p>Hosting, dominios, backups, seguridad. Me aseguro de que las páginas estén siempre activas.</p>
+                </div>
+                <div class="team-card">
+                    <span style="font-size: 2.5rem;">💻</span>
+                    <h3>Luisneiker Núñez</h3>
+                    <div class="team-role">Desarrollador Web</div>
+                    <p>Maquetación HTML/CSS/JS. Construye páginas rápidas, bonitas y adaptadas a celular.</p>
+                </div>
+                <div class="team-card">
+                    <span style="font-size: 2.5rem;">📈</span>
+                    <h3>Christian Certad</h3>
+                    <div class="team-role">Comercial / Ventas</div>
+                    <p>Escucha las necesidades del colegio y te explica cómo una web puede ayudarte a crecer.</p>
+                </div>
+            </div>
+            <p style="text-align: center; margin-top: 24px; font-size: 0.9rem; color: #666;">
+                📍 Estudiantes del INCES - Programa Desarrollo de Software<br>
+                🎯 Este proyecto es parte de nuestro portafolio de graduación
+            </p>
+        </section>
+
+        <!-- PRUEBA SOCIAL HONESTA (sin mentiras) -->
+        <section>
+            <h2>🏫 Estado del proyecto</h2>
+            <div class="social-proof">
+                <p style="font-size: 1.2rem; margin-bottom: 16px;">🔨 <strong>Proyecto en desarrollo</strong> 🔨</p>
+                <p>Actualmente estamos construyendo nuestra primera página demo y buscando el primer colegio que quiera tener presencia en internet.</p>
+                <p style="margin-top: 16px;"><strong>¿El primer colegio?</strong> La página es <strong>GRATIS</strong> a cambio de una recomendación y darnos permiso para usar las fotos en nuestro portafolio.</p>
+                <p style="margin-top: 24px; font-size: 0.9rem;">📸 Colegio [Nombre del colegio de Cristian] - Próximamente</p>
+            </div>
+        </section>
+
+        <section id="demo">
+            <h2>👀 Mira cómo trabajamos</h2>
+            <p style="text-align: center; margin-bottom: 24px;">Este es un ejemplo de página para colegio. Así quedaría el tuyo.</p>
+            <div style="text-align: center;">
+                <a href="#" class="cta-button" id="demoLink" style="background: #2a5298;">🔗 Ver página demo del colegio</a>
+                <p style="margin-top: 16px; font-size: 0.85rem; color: #777;">*Enlace activo cuando la página demo esté lista (Luis la está construyendo)</p>
+            </div>
+        </section>
+
+        <section id="precios">
+            <h2>💰 Inversión</h2>
+            <div class="price-box">
+                <p>🔹 <strong>Precio de lanzamiento</strong> 🔹</p>
+                <div class="price-number">$99 <small>instalación</small></div>
+                <div>+ $35 <small>mantenimiento mensual</small></div>
+                <div class="price-note">*Precio especial para los primeros 5 colegios</div>
+                <div class="price-note">🔸 El <strong>primer colegio</strong> que confíe en nosotros recibe la instalación <strong>GRATIS</strong> a cambio de una recomendación.</div>
+            </div>
+        </section>
+
+        <section id="contacto">
+            <h2>📞 ¿Hablamos?</h2>
+            <p style="text-align: center; margin-bottom: 24px;">Sin compromiso. Te mostramos cómo quedaría la página de tu colegio antes de decidir.</p>
+            <div style="text-align: center;">
+                <a href="https://wa.me/584121234567?text=Hola%2C%20vi%20su%20portafolio%20y%20me%20interesa%20una%20p%C3%A1gina%20para%20mi%20colegio" class="cta-button">💬 Escribir por WhatsApp</a>
+                <a href="mailto:equipo@colegiosweb.com" class="cta-button cta-button-outline">✉️ Enviar correo</a>
+            </div>
+            <p style="text-align: center; margin-top: 32px; font-size: 0.9rem;">
+                📱 Teléfono: +58 412 123 4567<br>
+                📧 Correo: equipo@colegiosweb.com
+            </p>
+        </section>
+    </div>
+
+    <footer>
+        <p>© 2026 Equipo INCES - Desarrollo de Software</p>
+        <p>Jesús Pérez · Luisneiker Núñez · Christian Certad</p>
+        <p>Proyecto de portafolio de graduación</p>
+    </footer>
+
+    <script>
+        // Cuando Luis tenga el enlace de la demo, cambias el # por el enlace real
+        document.getElementById('demoLink').href = "#";
+    </script>
+</body>
+</html>
